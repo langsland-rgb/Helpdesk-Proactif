@@ -1,0 +1,6 @@
+{
+  "name": "Helpdesk Proactif",
+  "description": "SaaS de Helpdesk Proactif avec ticketing, automatisation Windows à distance et tableau de bord client.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
